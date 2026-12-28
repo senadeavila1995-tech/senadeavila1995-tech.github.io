@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jesús Daniel de Ávila Niebles | Full Stack Developer</title>
+
+    <meta name="description" content="Portafolio profesional de Jesús Daniel de Ávila Niebles, desarrollador Full Stack Junior. Proyectos en Java, Spring Boot, React, TypeScript, C# y ASP.NET Core.">
+
+    <meta name="author" content="Jesús Daniel de Ávila Niebles">
+
+    <meta name="theme-color" content="#0d1117">
+
+    <link rel="icon" href="https://github.githubassets.com/favicons/favicon.svg">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --background: #0d1117;
+            --surface: #161b22;
+            --surface-light: #212936;
+            --primary: #58a6ff;
+            --secondary: #8b949e;
+            --text: #e6edf3;
+            --border: #30363d;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .navbar {
+            background: rgba(13, 17, 23, 0.95);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+
+        .navbar-brand {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .nav-link {
+            color: var(--text);
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(56, 139, 253, .13), transparent 35%),
+                var(--background);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            line-height: 1.12;
+        }
+
+        .text-primary-custom {
+            color: var(--primary);
+        }
+
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: var(--secondary);
+            margin-bottom: 45px;
+        }
+
+        .custom-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            height: 100%;
+            transition: transform .25s, border-color .25s;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+        }
+
+        .skill {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 14px 18px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            transition: .2s;
+        }
+
+        .skill:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .project-icon {
+            font-size: 2.2rem;
+            color: var(--primary);
+        }
+
+        .badge-tech {
+            background: var(--surface-light);
+            color: #c9d1d9;
+            border: 1px solid var(--border);
+            font-weight: 500;
+            margin: 3px;
+            padding: 7px 10px;
+        }
+
+        .btn-primary-custom {
+            background: #238636;
+            color: white;
+            border: 1px solid #2ea043;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary-custom:hover {
+            background: #2ea043;
+            color: white;
+        }
+
+        .btn-outline-custom {
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-outline-custom:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .timeline {
+            border-left: 2px solid var(--border);
+            padding-left: 25px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -33px;
+            top: 5px;
+            width: 14px;
+            height: 14px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .muted {
+            color: var(--secondary);
+        }
+
+        footer {
+            background: var(--surface);
+            border-top: 1px solid var(--border);
+            padding: 30px 0;
+        }
+
+        a {
+            transition: .2s;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#inicio">
+            <i class="bi bi-code-slash"></i> Jesús Daniel
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto gap-lg-3">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
+                <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- INICIO -->
+<header class="hero" id="inicio">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-9">
+
+                <p class="text-primary-custom fw-semibold mb-3">
+                    DESARROLLADOR DE SOFTWARE
+                </p>
+
+                <h1>
+                    Hola, soy <br>
+                    <span class="text-primary-custom">
+                        Jesús Daniel de Ávila Niebles
+                    </span>
+                </h1>
+
+                <h2 class="h3 mt-4 mb-3">
+                    Full Stack Developer Junior
+                </h2>
+
+                <p class="muted fs-5 mb-4" style="max-width: 700px;">
+                    Desarrollador de software enfocado en la construcción
+                    de aplicaciones web, APIs REST y soluciones empresariales.
+                    Me interesa crear productos funcionales, mantenibles
+                    y orientados a resolver problemas reales.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+
+                    <a href="#proyectos" class="btn-primary-custom">
+                        <i class="bi bi-folder2-open"></i>
+                        Ver proyectos
+                    </a>
+
+                    <a href="#contacto" class="btn-outline-custom">
+                        <i class="bi bi-envelope"></i>
+                        Contactarme
+                    </a>
+
+                    <a href="https://github.com/senadeavila1995-tech"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-outline-custom">
+                        <i class="bi bi-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- SOBRE MÍ -->
+<section class="section" id="sobre-mi">
+    <div class="container">
+
+        <h2 class="section-title">
+            Sobre <span class="text-primary-custom">mí</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Perfil profesional
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-lg-8">
+                <div class="custom-card p-4">
+
+                    <p class="muted fs-5">
+                        Soy Técnico en Programación de Software del SENA
+                        y estudiante de Análisis y Desarrollo de Software.
+                    </p>
+
+                    <p class="muted">
+                        He desarrollado proyectos que integran tecnologías
+                        de frontend y backend, bases de datos relacionales
+                        y servicios web. Mi experiencia práctica incluye
+                        el desarrollo de aplicaciones y la participación
+                        en actividades de programación en Tecnoparque SENA.
+                    </p>
+
+                    <p class="muted mb-0">
+                        Actualmente busco oportunidades como desarrollador
+                        Full Stack Junior para continuar fortaleciendo mis
+                        habilidades y aportar a equipos de desarrollo.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="custom-card p-4">
+
+                    <h5 class="mb-3">
+                        <i class="bi bi-person-workspace text-primary-custom"></i>
+                        Información
+                    </h5>
+
+                    <p class="muted mb-2">
+                        <i class="bi bi-geo-alt text-primary-custom"></i>
+                        Barranquilla, Colombia
+                    </p>
+
+                    <p class="muted mb-2">
+                        <i class="bi bi-briefcase text-primary-custom"></i>
+                        Full Stack Developer Junior
+                    </p>
+
+                    <p class="muted mb-0">
+                        <i class="bi bi-code-square text-primary-custom"></i>
+                        Desarrollo web
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TECNOLOGÍAS -->
+<section class="section" id="tecnologias"
+         style="background: #111820;">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Tecnologías y <span class="text-primary-custom">herramientas</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Tecnologías utilizadas en mis proyectos
+        </p>
+
+        <div class="row g-3">
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">Java</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">Spring Boot</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">C#</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">ASP.NET Core</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">React</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">TypeScript</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">JavaScript</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">Node.js</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">MySQL</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">MongoDB</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">Bootstrap</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill">Git y GitHub</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="section" id="proyectos">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Mis <span class="text-primary-custom">proyectos</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Aplicaciones y soluciones desarrolladas
+        </p>
+
+        <div class="row g-4">
+
+            <!-- MARKETPLACE -->
+            <div class="col-lg-6">
+
+                <div class="custom-card p-4">
+
+                    <div class="project-icon mb-3">
+                        <i class="bi bi-shop"></i>
+                    </div>
+
+                    <span class="badge bg-success mb-3">
+                        Proyecto principal
+                    </span>
+
+                    <h3 class="h4">Marketplace</h3>
+
+                    <p class="muted">
+                        Aplicación web de comercio electrónico que integra
+                        una interfaz desarrollada con React y TypeScript
+                        y un backend construido con ASP.NET Core.
+                        Utiliza MySQL para la gestión de información.
+                    </p>
+
+                    <div class="mb-3">
+                        <span class="badge badge-tech">React</span>
+                        <span class="badge badge-tech">TypeScript</span>
+                        <span class="badge badge-tech">C#</span>
+                        <span class="badge badge-tech">ASP.NET Core</span>
+                        <span class="badge badge-tech">MySQL</span>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2">
+
+                        <a href="https://github.com/senadeavila1995-tech/marketplace-frontend"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-primary-custom">
+                            <i class="bi bi-github"></i>
+                            Frontend
+                        </a>
+
+                        <a href="https://github.com/senadeavila1995-tech/marketplace-api"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn-outline-custom">
+                            <i class="bi bi-server"></i>
+                            Backend
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ERP -->
+            <div class="col-lg-6">
+
+                <div class="custom-card p-4">
+
+                    <div class="project-icon mb-3">
+                        <i class="bi bi-building"></i>
+                    </div>
+
+                    <h3 class="h4">ERP Empresarial</h3>
+
+                    <p class="muted">
+                        Sistema empresarial orientado a la administración
+                        de operaciones, usuarios, inventario y procesos
+                        de negocio, con backend desarrollado en Java
+                        y Spring Boot.
+                    </p>
+
+                    <div class="mb-3">
+                        <span class="badge badge-tech">Java</span>
+                        <span class="badge badge-tech">Spring Boot</span>
+                        <span class="badge badge-tech">React</span>
+                        <span class="badge badge-tech">MySQL</span>
+                    </div>
+
+                    <a href="https://github.com/senadeavila1995-tech/erp-empresarial"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-primary-custom">
+                        <i class="bi bi-github"></i>
+                        Ver repositorio
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- POS -->
+            <div class="col-lg-6">
+
+                <div class="custom-card p-4">
+
+                    <div class="project-icon mb-3">
+                        <i class="bi bi-receipt"></i>
+                    </div>
+
+                    <h3 class="h4">POS Contable</h3>
+
+                    <p class="muted">
+                        Proyecto orientado a procesos de punto de venta
+                        y gestión contable, con servicios backend,
+                        persistencia de datos y control de acceso
+                        por roles.
+                    </p>
+
+                    <div class="mb-3">
+                        <span class="badge badge-tech">Node.js</span>
+                        <span class="badge badge-tech">TypeScript</span>
+                        <span class="badge badge-tech">MySQL</span>
+                        <span class="badge badge-tech">REST API</span>
+                    </div>
+
+                    <a href="https://github.com/senadeavila1995-tech/pos-contable-backend"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-primary-custom">
+                        <i class="bi bi-github"></i>
+                        Ver repositorio
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FORMACIÓN -->
+<section class="section" id="formacion"
+         style="background: #111820;">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Formación y <span class="text-primary-custom">experiencia</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Mi recorrido en el desarrollo de software
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h5>Técnico en Programación de Software</h5>
+                <p class="text-primary-custom mb-1">SENA</p>
+                <p class="muted">
+                    Formación técnica en programación y desarrollo
+                    de software.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h5>Análisis y Desarrollo de Software (ADSO)</h5>
+                <p class="text-primary-custom mb-1">SENA</p>
+                <p class="muted">
+                    Formación tecnológica en análisis, diseño,
+                    desarrollo y construcción de soluciones de software.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h5>Prácticas en Tecnoparque</h5>
+                <p class="text-primary-custom mb-1">
+                    2 de mayo – 2 de noviembre de 2025
+                </p>
+                <p class="muted">
+                    Seis meses de experiencia práctica en actividades
+                    relacionadas con programación y desarrollo
+                    de software.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+
+    <div class="container text-center">
+
+        <h2 class="section-title">
+            Hablemos de <span class="text-primary-custom">tecnología</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Estoy interesado en oportunidades profesionales
+            como desarrollador Full Stack Junior.
+        </p>
+
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+
+            <a href="https://github.com/senadeavila1995-tech"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-primary-custom">
+                <i class="bi bi-github"></i>
+                GitHub
+            </a>
+
+            <!-- Reemplaza el enlace con la URL de tu perfil de LinkedIn -->
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-outline-custom">
+                <i class="bi bi-linkedin"></i>
+                LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+    <div class="container text-center">
+
+        <p class="mb-2">
+            <strong>Jesús Daniel de Ávila Niebles</strong>
+        </p>
+
+        <p class="muted small mb-2">
+            Full Stack Developer Junior | Barranquilla, Colombia
+        </p>
+
+        <p class="muted small mb-0">
+            © <span id="year"></span> Todos los derechos reservados.
+        </p>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
